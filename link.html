@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>(MMS) - Links</title>
+    
+    <!-- Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Icon Libraries -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@3.5.0/fonts/remixicon.css" rel="stylesheet">
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+    
+    <!-- Inline script to prevent theme flashing on load -->
+    <script>
+        const savedTheme = localStorage.getItem('theme') || 'system';
+        if (savedTheme === 'system') {
+            const isDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+            document.documentElement.setAttribute('data-theme', isDark ? 'dark' : 'light');
+        } else {
+            document.documentElement.setAttribute('data-theme', savedTheme);
+        }
+    </script>
+    
+    <link rel="stylesheet" href="link.css">
+</head>
+<body>
+
+    <div class="dynamic-bg"></div>
+    <div class="bg-overlay"></div>
+
+    <!-- Theme Switcher -->
+    <div class="theme-switcher">
+        <button class="theme-btn" id="theme-btn" aria-label="Toggle Theme"></button>
+        <div class="theme-dropdown" id="theme-dropdown">
+            <button class="theme-option" data-theme-val="light">
+                <i class="ph ph-sun" style="font-size: 16px;"></i>
+                Light
+            </button>
+            <button class="theme-option" data-theme-val="dark">
+                <i class="ph ph-moon" style="font-size: 16px;"></i>
+                Dark
+            </button>
+            <button class="theme-option" data-theme-val="system">
+                <i class="ph ph-desktop" style="font-size: 16px;"></i>
+                System
+            </button>
+        </div>
+    </div>
+
+    <div class="app-container" id="app-container">
+        
+        <div class="layout-wrapper">
+            
+            <!-- LEFT COLUMN: PROFILE SIDEBAR -->
+            <div class="profile-sidebar">
+                <div class="avatar-wrap">
+                    <div class="avatar-glow"></div>
+                    <img src="https://images.unsplash.com/photo-1533738363-b7f9aef128ce?auto=format&fit=crop&w=500&h=500&q=80" alt="MMS Avatar" class="avatar">
+                </div>
+                
+                <h1 class="profile-name">
+                    MMS
+                    <i class="ri-verified-badge-fill verified-badge" style="font-size: 22px;"></i>
+                </h1>
+                <p class="profile-role">FrontEnd Developer</p>
+                <p style="font-size: 13px; font-weight: 500; font-style: italic; color: var(--text-secondary); margin-bottom: 16px; background: var(--glass-bg); padding: 6px 12px; border-radius: 12px; border: 1px solid var(--glass-border);">
+                    "We Die But Our History doesn't Die"
+                </p>
+                <p class="profile-bio">I enjoy turning complex problems into simple, beautiful and intuitive designs. My job is to build your website so that it is functional and user-friendly but at the same time attractive.</p>
+
+                <div class="stats-row">
+                    <div class="stat-item"><span class="stat-val">Egypt</span><span class="stat-label">Location</span></div>
+                    <div class="stat-divider"></div>
+                    <div class="stat-item"><span class="stat-val">MUST</span><span class="stat-label">BIS Graduate</span></div>
+                </div>
+
+                <button class="btn" onclick="openSheet('half')">
+                    <i class="ph-bold ph-info" style="font-size: 18px;"></i>
+                    About & Info
+                </button>
+            </div>
+
+            <!-- RIGHT COLUMN: MAIN CONTENT -->
+            <div class="content-area">
+                
+                <!-- LIVE STATUS BANNER -->
+                <div class="status-banner">
+                    <div class="pulse-ring"></div>
+                    <div class="status-text">
+                        <div class="status-title">What I'm Doing</div>
+                        <div class="status-desc">Web Development & Game Creation</div>
+                    </div>
+                </div>
+
+                <!-- LINKS GRID -->
+                <div class="links-grid">
+                    <a href="#" class="link-card highlight">
+                        <div class="link-icon-wrap"><i class="fa-solid fa-pen-nib" style="font-size: 20px; color: var(--text-primary);"></i></div>
+                        <div style="display: flex; flex-direction: column; flex: 1;">
+                            <span class="link-title">Web Design</span>
+                            <span style="font-size: 12px; color: var(--text-secondary); margin-top: 2px;">Modern and high-quality designs</span>
+                        </div>
+                        <i class="ph-bold ph-arrow-right link-arrow" style="font-size: 20px;"></i>
+                    </a>
+                    
+                    <a href="#" class="link-card highlight">
+                        <div class="link-icon-wrap"><i class="fa-solid fa-code" style="font-size: 20px; color: var(--text-primary);"></i></div>
+                        <div style="display: flex; flex-direction: column; flex: 1;">
+                            <span class="link-title">Web Development</span>
+                            <span style="font-size: 12px; color: var(--text-secondary); margin-top: 2px;">Professional level site development</span>
+                        </div>
+                        <i class="ph-bold ph-arrow-right link-arrow" style="font-size: 20px;"></i>
+                    </a>
+
+                    <a href="#" class="link-card">
+                        <div class="link-icon-wrap"><i class="ri-gamepad-line" style="font-size: 24px; color: var(--text-secondary);"></i></div>
+                        <div style="display: flex; flex-direction: column; flex: 1;">
+                            <span class="link-title">Game Developing</span>
+                            <span style="font-size: 12px; color: var(--text-secondary); margin-top: 2px;">I make games for all platforms</span>
+                        </div>
+                        <i class="ph-bold ph-arrow-right link-arrow" style="font-size: 20px;"></i>
+                    </a>
+
+                    <a href="#" class="link-card">
+                        <div class="link-icon-wrap"><i class="fa-solid fa-briefcase" style="font-size: 20px; color: var(--text-secondary);"></i></div>
+                        <div style="display: flex; flex-direction: column; flex: 1;">
+                            <span class="link-title">Keme Group Specialties</span>
+                            <span style="font-size: 12px; color: var(--text-secondary); margin-top: 2px;">Business & Corporate Coordination</span>
+                        </div>
+                        <i class="ph-bold ph-arrow-right link-arrow" style="font-size: 20px;"></i>
+                    </a>
+                </div>
+            </div>
+
+        </div>
+
+        <!-- MODAL OVERLAY & BOTTOM SHEET -->
+        <div class="sheet-overlay" id="sheet-overlay" onclick="closeSheet()"></div>
+        
+        <div class="bottom-sheet" id="bottom-sheet">
+            
+            <button class="close-btn" onclick="closeSheet()" aria-label="Close menu">
+                <i class="ri-close-line" style="font-size: 24px;"></i>
+            </button>
+
+            <div class="drag-handle-area" id="drag-handle">
+                <div class="drag-handle"></div>
+            </div>
+            
+            <div class="sheet-content">
+                <h2 class="sheet-title">About Me</h2>
+                
+                <div class="info-card">
+                    <p style="color: var(--text-primary); font-size: 15px; line-height: 1.6; margin-bottom: 16px;">
+                        I'm a FrontEnd Developer from Egypt, working in web development. I enjoy turning complex problems into simple, beautiful and intuitive designs.
+                    </p>
+                    <p style="color: var(--text-secondary); font-size: 14px; line-height: 1.6;">
+                        Moreover, I add a personal touch to your product and make sure that it is eye-catching and easy to use. My aim is to bring across your message and identity in the most creative way.
+                    </p>
+                </div>
+
+                <div class="grid-2">
+                    <div class="grid-card">
+                        <i class="fa-solid fa-cake-candles" style="font-size: 24px; color: var(--accent-color); margin-bottom: 8px;"></i>
+                        <span style="font-size: 11px; text-transform: uppercase; color: var(--text-secondary); letter-spacing: 1px;">Birthday</span>
+                        <span style="font-weight: 600; font-size: 14px; margin-top: 4px;">February 9, 2005</span>
+                    </div>
+                    <div class="grid-card">
+                        <i class="fa-solid fa-graduation-cap" style="font-size: 24px; color: #3b82f6; margin-bottom: 8px;"></i>
+                        <span style="font-size: 11px; text-transform: uppercase; color: var(--text-secondary); letter-spacing: 1px;">Education</span>
+                        <span style="font-weight: 600; font-size: 14px; margin-top: 4px;">Graduated BIS (MUST)</span>
+                    </div>
+                </div>
+
+                <!-- SOCIAL ICONS -->
+                <div class="info-card" style="display: flex; align-items: center; justify-content: center; gap: 24px; padding: 16px;">
+                    <a href="#" style="color: var(--text-secondary); transition: 0.2s;"><i class="ph ph-globe" style="font-size: 28px;"></i></a>
+                    <a href="#" style="color: var(--text-secondary); transition: 0.2s;"><i class="ri-instagram-line" style="font-size: 28px;"></i></a>
+                    <a href="#" style="color: var(--text-secondary); transition: 0.2s;"><i class="fa-brands fa-github" style="font-size: 28px;"></i></a>
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+    <script src="link.js"></script>
+</body>
+</html>
